@@ -1,0 +1,147 @@
+body {
+    font-family: 'Times New Roman', sans-serif;
+    background: #fff;
+    position: relative;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: url('aclc building.jpg') no-repeat center center fixed;
+    background-size: cover;
+    opacity: 0.6;
+    z-index: -1;
+}
+
+ .login-container {
+     background: #fff;
+     padding: 2rem 3rem;
+     border-radius: 8px;
+     box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+     width: 300px;
+     font-size: 1.2rem;
+     position: relative;
+     overflow: hidden;
+     margin: 0;
+}
+/* Watermark effect for logo background */
+.login-container::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 390px;
+    height: 380px;
+    background: url('Logo cleared.png') no-repeat center center;
+    background-size: contain;
+    opacity: 0.4;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.login-container * {
+    position: relative;
+    z-index: 1;
+}
+
+.dashboard-actions {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin: 1.5rem 0 1rem 0;
+}
+
+.dashboard-actions button {
+    padding: 0.5rem 1.2rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    background: #007bff;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.dashboard-actions button:hover {
+    background: #0056b3;
+}
+
+.logo-space {
+    display: none;
+}
+
+ .login-container label {
+    display: block;
+    margin-bottom: 0.5rem;
+    margin-top: 1rem;
+    font-size: 1.1rem;
+}
+
+.login-container input[type="text"],
+.login-container input[type="password"] {
+    width: 100%;
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.login-container button {
+    width: 100%;
+    padding: 1rem;
+    background: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: background 0.2s;
+    opacity: 1 !important;
+}
+/* Dashboard header styles */
+.dashboard-header {
+    width: 100vw;
+    position: relative;
+    text-align: center;
+    font-size: 500px;
+    font-weight: bold;
+    display: flex;
+    align-items: top;
+    justify-content: top;
+    margin-top: 0;
+    height: 800px;
+    left: 150px;
+}
+.dashboard-title {
+    flex: 1;
+    text-align: center;
+    font-size: 2.3rem;
+    font-weight: bold;
+    color: #222;
+    margin: 0;
+    letter-spacing: 1px;
+    z-index: 1;
+    left: 150px;
+}
+
+.login-container button:disabled {
+    opacity: 1 !important;
+    background: #007bff !important;
+    color: #fff !important;
+}
+
+
+.login-container button:hover {
+    background: #0056b3;
+}
